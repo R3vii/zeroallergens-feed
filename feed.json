@@ -1,0 +1,25 @@
+{
+  "articles": [
+    {
+      "id": "art-1",
+      "title": "Przegląd produktów bezglutenowych w Auchan",
+      "category": "Poradnik zakupowy",
+      "summary": "Sprawdziliśmy składy najpopularniejszych przekąsek. Zobacz, które są bezpieczne, a które mają śladowe ilości glutenu",
+      "content": "Pełna treść artykułu z opisem produktów, na co zwracać uwagę na etykiecie i które partie są certyfikowane...",
+      "imageUrl": "https://r3vii.github.io/zeroallergens-feed/images/auchan.png",
+      "publishedAt": "2026-12-07",
+      "relatedProducts": [
+        {
+          "ean": "8588005524018",
+          "name": "Rurki kukurydziane nadziewane kremem kakaowym",
+          "brand": "Alaska"
+        },
+        {
+          "ean": "8008698004708",
+          "name": "Wafelki orzechowe bezglutenowe",
+          "brand": "Schar"
+        }
+      ]
+    }
+  ]
+}
